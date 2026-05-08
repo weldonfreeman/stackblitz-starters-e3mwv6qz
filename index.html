@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Home</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <!--
+      Need a visual blank slate?
+      Remove all code in `styles.css`!
+    -->
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <nav>
+      <a href="/" aria-current="page">Home</a>
+      <a href="/page2.html">Other page</a>
+    </nav>
+    <main>
+      <h1>Home page</h1>
+    </main>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Soccer Kings</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Rubik&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+    <a href="page2.html">Survey</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Soccer Kings</h1>
+    <p>Dominate the field</p>
+    <button onclick="showSurvey()">Start Your Journey</button>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <h2>About Us</h2>
+
+    <p>
+      Millions of athletes dream of going pro but don’t know where to start.
+      Soccer Kings helps players aged 12–25 build a path to professional soccer
+      through personalized training plans.
+    </p>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="steps">
+
+    <h2>How It Works</h2>
+
+    <div class="card">
+      <h3>1. Your Age</h3>
+
+      <p>
+        We adjust your training intensity based on your stage of development.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>2. Experience</h3>
+
+      <p>
+        Beginner or advanced, we tailor drills to your level.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>3. Physicality</h3>
+
+      <p>
+        We create workouts to improve strength, speed, and endurance.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- SURVEY -->
+  <section class="survey" id="survey">
+
+    <h2>Your Personalized Plan</h2>
+
+    <form id="surveyForm">
+
+      <div class="form-group">
+        <label for="age">Your Age (12–25):</label>
+
+        <input
+          type="number"
+          id="age"
+          name="age"
+          min="12"
+          max="25"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="experience">Experience Level:</label>
+
+        <select id="experience" required>
+          <option value="">Select your level</option>
+          <option>Beginner</option>
+          <option>Intermediate</option>
+          <option>Advanced</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="physicality">Physicality:</label>
+
+        <select id="physicality" required>
+          <option value="">Select one</option>
+          <option>Low</option>
+          <option>Medium</option>
+          <option>High</option>
+        </select>
+      </div>
+
+      <button type="submit">Get My Plan</button>
+
+    </form>
+
+    <p id="confirmation">
+      Thank you! Your personalized plan is ready.
+    </p>
+
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h2>Ready to Go Pro?</h2>
+
+    <button onclick="showSurvey()">
+      Take the Survey
+    </button>
+  </section>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
